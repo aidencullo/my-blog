@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <title>Has NYC Rent Outpaced Inflation? 🏠 · Miscellany</title>
 <link rel="stylesheet" href="../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Show TL;DR only';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Show full post';
+  }
+}
+</script>
 </head>
 <body>
 <p><a href="../../">Home</a></p>
@@ -11,6 +27,11 @@
 <p>By Aiden Cullo</p>
 <p>Dec 2, 2026</p>
 <hr>
+<p><button id="toggle" onclick="toggleMode()">Show TL;DR only</button></p>
+<div id="tldr" style="display: none;">
+<p><strong>TL;DR:</strong> Yes — New York asking rents rose faster than inflation, but only by a few to about fifteen points depending on the source, while most other US cities' rents lagged inflation, Toronto's outpaced it, London's tracked it, and Paris's lagged it.</p>
+</div>
+<div id="full">
 <h2>The short answer</h2>
 <p>Yes, on asking-rent measures — but how big the gap is depends heavily on which rent series you look at, and one major series says New York rent roughly tracked, or even lagged, inflation.</p>
 <p>There is no single "median rent in New York City." Different sources measure different things: asking rents on listings, modelled new-lease medians, or what sitting tenants actually pay. They disagree by up to about $1,600 a month. So this post keeps each source separate, and always says which one it is.</p>
@@ -105,6 +126,7 @@
 <p>City vs metro matters too, and so does the starting month. Rents crashed in 2020, so measuring from the December 2020 trough would wildly overstate the rise. The comparisons above use pre-pandemic starting points, and same-month windows where possible.</p>
 <p>So: if you're looking for a new apartment in New York right now, yes, asking rents have outpaced inflation. If you're already in a place, what you're actually paying may well have tracked it.</p>
 <p>Sources: <a href="https://streeteasy.com/blog/nyc-rental-market-update-one-year-after-fare-act/">StreetEasy</a>, <a href="https://www.realtor.com/research/may-2025-rent/">Realtor.com May 2025 rent report</a>, <a href="https://www.realtor.com/research/nyc-q4-2025/">Realtor.com NYC Q4 2025</a>, <a href="https://www.apartmentlist.com/renter-life/how-much-is-rent-in-new-york">Apartment List</a>, <a href="https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexhistorical_us_table.htm">BLS CPI</a>, <a href="https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?GeographyType=MetropolitanMajorArea&GeographyId=2270&CategoryLevel1=Primary+Rental+Market&CategoryLevel2=Summary+Statistics&RowField=TIMESERIES">CMHC Toronto</a></p>
+</div>
 <hr>
 <p>Aiden Cullo is a software engineer in New York City. He writes Miscellany, a blog about random topics. The views in this post are his own.</p>
 <p>© 2026 Aiden Cullo</p>

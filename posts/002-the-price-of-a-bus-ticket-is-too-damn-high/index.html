@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <title>The Price of a Bus Ticket Is TOO DAMN HIGH 🚌 · Miscellany</title>
 <link rel="stylesheet" href="../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Show TL;DR only';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Show full post';
+  }
+}
+</script>
 </head>
 <body>
 <p><a href="../../">Home</a></p>
@@ -11,6 +27,11 @@
 <p>By Aiden Cullo</p>
 <p>Dec 2, 2026</p>
 <hr>
+<p><button id="toggle" onclick="toggleMode()">Show TL;DR only</button></p>
+<div id="tldr" style="display: none;">
+<p><strong>TL;DR:</strong> My Trailways ticket from New York City to Rosendale is $35 one way now, up 75% from $20 five or six years ago — well above the roughly 29% general inflation over that time, and about three and a half hours of work at $20 an hour for the round trip.</p>
+</div>
+<div id="full">
 <h2>My ticket</h2>
 <p>I take Trailways from New York City to Rosendale. I just bought a ticket for the end of December, going home for the holidays — a month in advance, and it still came to $35 one way.</p>
 <p>The fare itself was $31, plus service charges, so $35 total. One way. For a roughly 2-hour bus ride.</p>
@@ -63,6 +84,7 @@
 <p>I couldn't find a published year-by-year history of this exact Trailways fare to check it against, so this is based on my $20 memory and the CPI — but the gap is big enough that the exact starting year doesn't change the conclusion much. If the $20 was from 2019 instead of 2020, the inflation-adjusted price would still be around $26.</p>
 <p>And I feel the same way about rent — that it's gone up faster than inflation too. That's a feeling, not something I've checked with numbers here, but the bus ticket one I <em>have</em> checked, and the feeling holds up.</p>
 <p>Sources: <a href="https://en.wikipedia.org/wiki/Trailways_Transportation_System">Trailways Transportation System on Wikipedia</a>, <a href="https://trailways.com">Trailways.com</a>, <a href="https://inflationcalculator.com/inflation/2020-to-2026/">BLS CPI, 2020–2026</a></p>
+</div>
 <hr>
 <p>Aiden Cullo is a software engineer in New York City. He writes Miscellany, a blog about random topics. The views in this post are his own.</p>
 <p>© 2026 Aiden Cullo</p>
