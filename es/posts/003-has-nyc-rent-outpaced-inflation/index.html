@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>¿El alquiler en Nueva York ha subido más que la inflación? 🏠 · Miscelánea</title>
+<link rel="stylesheet" href="../../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Mostrar solo el resumen';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Mostrar el artículo completo';
+  }
+}
+</script>
+</head>
+<body>
+<p><a href="../../">Inicio</a></p>
+<p><a href="../../../posts/003-has-nyc-rent-outpaced-inflation/">English</a> · <a href="../../../fr/posts/003-has-nyc-rent-outpaced-inflation/">Français</a> · Español</p>
+<h1>¿El alquiler en Nueva York ha subido más que la inflación? 🏠</h1>
+<p>Por Aiden Cullo</p>
+<p>2 dic. 2026</p>
+<hr>
+<p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+<div id="tldr">
+<p><strong>TL;DR:</strong></p>
+<p>Sí, el alquiler en la ciudad de Nueva York superó a la inflación, mientras que en otros lugares el panorama es mixto: en algunas ciudades sí, en la mayoría no.</p>
+</div>
+<div id="full" style="display: none;">
+<h2>La respuesta corta</h2>
+<p>Sí, según las medidas de alquileres publicados, pero la magnitud de la brecha depende mucho de qué serie de alquileres se mire, y una serie importante dice que el alquiler de Nueva York más o menos siguió a la inflación, o incluso se quedó atrás.</p>
+<p>No existe un único «alquiler mediano en la ciudad de Nueva York». Las distintas fuentes miden cosas distintas: alquileres publicados en los anuncios, medianas modeladas de nuevos contratos, o lo que pagan realmente los inquilinos actuales. Difieren hasta en unos $1,600 al mes. Así que este artículo mantiene cada fuente por separado, y siempre dice cuál es.</p>
+<h2>Ciudad de Nueva York</h2>
+<table>
+<tr><th>Fuente</th><th>Entonces</th><th>Ahora</th><th>Cambio del alquiler</th><th>Inflación (mismo periodo)</th></tr>
+<tr><td>StreetEasy, alquiler mediano publicado, toda la ciudad</td><td>~$2,900, ene. 2020</td><td>$4,199, may. 2026</td><td>+44.8%</td><td>+29.9%</td></tr>
+<tr><td>Zillow, alquiler típico observado, metro</td><td>$2,448, ene. 2020</td><td>$3,232, ene. 2026</td><td>+32.0%</td><td>+26.1%</td></tr>
+<tr><td>Realtor.com, alquiler mediano publicado, metro (0–2 dorm.)</td><td>~$2,255, may. 2019</td><td>$2,902, may. 2025</td><td>+28.7%</td><td>+25.6%</td></tr>
+<tr><td>Apartment List, alquiler mediano de nuevos contratos, ciudad</td><td>$2,065, sep. 2019</td><td>$2,602, sep. 2026</td><td>+26.0%</td><td>+31.2%</td></tr>
+<tr><td>Realtor.com, alquiler mediano publicado, ciudad</td><td>~$2,872, 4.º trim. 2019</td><td>$3,585, 4.º trim. 2025</td><td>+24.8%</td><td>~+26%</td></tr>
+</table>
+<p>Según las cifras de StreetEasy, un alquiler de $2,900 que solo hubiera seguido a la inflación sería de unos $3,767 en mayo de 2026. El alquiler mediano publicado real era de $4,199, unos $432 más al mes. Según las cifras de Apartment List, ocurre lo contrario: un alquiler de $2,065 que hubiera seguido a la inflación sería de unos $2,710 en septiembre de 2026, y el real era de $2,602, unos $108 menos al mes.</p>
+<p>Como referencia, $1,000 en 2019 serían $1,259 en dólares de 2025, y $1,000 en 2020 serían $1,244 en dólares de 2025, según el IPC de la Oficina de Estadísticas Laborales.</p>
+<h2>Gráfico: crecimiento del alquiler en Nueva York frente a la inflación, por fuente</h2>
+<p>Cada barra es una fuente distinta y un periodo distinto, así que lean las etiquetas: no todas miden lo mismo.</p>
+<div>
+<p>StreetEasy, ene. 2020 → may. 2026: +44.8%</p>
+<div style="background: #555; color: white; padding: 4px; width: 45%;">44.8%</div>
+<p>IPC, ene. 2020 → may. 2026: +29.9%</p>
+<div style="background: #888; color: white; padding: 4px; width: 30%;">29.9%</div>
+<p>Zillow metro, ene. 2020 → ene. 2026: +32.0%</p>
+<div style="background: #555; color: white; padding: 4px; width: 32%;">32.0%</div>
+<p>IPC, ene. 2020 → ene. 2026: +26.1%</p>
+<div style="background: #888; color: white; padding: 4px; width: 26%;">26.1%</div>
+<p>Realtor.com metro, may. 2019 → may. 2025: +28.7%</p>
+<div style="background: #555; color: white; padding: 4px; width: 29%;">28.7%</div>
+<p>IPC, may. 2019 → may. 2025: +25.6%</p>
+<div style="background: #888; color: white; padding: 4px; width: 26%;">25.6%</div>
+<p>Apartment List, sep. 2019 → sep. 2026: +26.0%</p>
+<div style="background: #555; color: white; padding: 4px; width: 26%;">26.0%</div>
+<p>IPC, sep. 2019 → sep. 2026: +31.2%</p>
+<div style="background: #888; color: white; padding: 4px; width: 31%;">31.2%</div>
+</div>
+<h2>Otras ciudades de EE. UU.</h2>
+<p>Usando las medianas metro de Realtor.com, may. 2019 → may. 2025, con el IPC de EE. UU. subiendo un 25.6% en el mismo periodo:</p>
+<table>
+<tr><th>Metro</th><th>Alquiler mediano, may. 2025</th><th>Cambio del alquiler</th><th>Veredicto</th></tr>
+<tr><td>Miami</td><td>$2,350</td><td>+36.2%</td><td>Superó a la inflación</td></tr>
+<tr><td>New York</td><td>$2,902</td><td>+28.7%</td><td>Superó, modestamente</td></tr>
+<tr><td>Austin</td><td>$1,463</td><td>+19.4%</td><td>Se quedó atrás</td></tr>
+<tr><td>Chicago</td><td>$1,793</td><td>+15.1%</td><td>Se quedó atrás</td></tr>
+<tr><td>Los Angeles</td><td>$2,711</td><td>+14.2%</td><td>Se quedó atrás</td></tr>
+<tr><td>San Francisco</td><td>$2,723</td><td>−3.2%</td><td>Se quedó atrás — el alquiler bajó</td></tr>
+<tr><td>EE. UU., mediana de las 50 metros</td><td>$1,705</td><td>+19.6%</td><td>Se quedó atrás</td></tr>
+</table>
+<p>A nivel nacional, los alquileres se quedaron atrás de la inflación en ese periodo. Solo 9 de las 50 principales metros la superaron; Nueva York y Miami estaban entre ellas. San Francisco es la excepción en el otro sentido: su alquiler realmente bajó en esos seis años, aunque desde entonces se ha recuperado, hasta $3,094 en octubre de 2026.</p>
+<h2>Gráfico: otras ciudades de EE. UU. frente a la inflación</h2>
+<div>
+<p>Miami: +36.2%</p>
+<div style="background: #555; color: white; padding: 4px; width: 36%;">36.2%</div>
+<p>Nueva York metro: +28.7%</p>
+<div style="background: #555; color: white; padding: 4px; width: 29%;">28.7%</div>
+<p>IPC de EE. UU.: +25.6%</p>
+<div style="background: #888; color: white; padding: 4px; width: 26%;">25.6%</div>
+<p>Austin: +19.4%</p>
+<div style="background: #555; color: white; padding: 4px; width: 19%;">19.4%</div>
+<p>Chicago: +15.1%</p>
+<div style="background: #555; color: white; padding: 4px; width: 15%;">15.1%</div>
+<p>Los Ángeles: +14.2%</p>
+<div style="background: #555; color: white; padding: 4px; width: 14%;">14.2%</div>
+<p>San Francisco: −3.2%</p>
+<div style="background: #888; color: white; padding: 4px; width: 10%;">−3.2%</div>
+</div>
+<h2>Otros países</h2>
+<p>La inflación es distinta en cada país, y el alquiler también. Comparando los cambios porcentuales dentro de cada país:</p>
+<table>
+<tr><th>Ciudad</th><th>Cambio del alquiler</th><th>Inflación</th><th>Veredicto</th></tr>
+<tr><td>Toronto, oct. 2019 → oct. 2025</td><td>Alquiler mediano C$1,395 → C$1,850, +32.6%</td><td>IPC de Canadá +20.7%</td><td>Claramente superó</td></tr>
+<tr><td>Londres, 2019 → 2025</td><td>Alquiler medio £1,737 → £2,268, +30.6%</td><td>IPC del Reino Unido +28.4%</td><td>Más o menos siguió</td></tr>
+<tr><td>París, 2019 → 2025</td><td>Alquiler medio €23.3/m² → €26.3/m², +12.9%</td><td>IPC de Francia +16.0%</td><td>Se quedó atrás</td></tr>
+</table>
+<p>Toronto es el caso más claro de alquiler superando a la inflación fuera de EE. UU.: su alquiler mediano subió unos 12 puntos más rápido que la inflación canadiense. Londres más o menos la siguió. París se quedó atrás: París tiene control de alquileres desde julio de 2019.</p>
+<p>Tokio es un hueco en este artículo: no se encontró una mediana oficial comparable del alquiler para 2019 frente a 2025. Lo que está documentado es que los alquileres anunciados en Tokio subieron alrededor de un 20 % entre enero de 2016 y abril de 2025, mientras que el componente de alquiler del IPC solo subió alrededor de un 2 % en el mismo periodo.</p>
+<h2>Gráfico: alquiler frente a inflación, a nivel internacional</h2>
+<div>
+<p>Alquiler en Toronto: +32.6%</p>
+<div style="background: #555; color: white; padding: 4px; width: 33%;">32.6%</div>
+<p>IPC de Canadá: +20.7%</p>
+<div style="background: #888; color: white; padding: 4px; width: 21%;">20.7%</div>
+<p>Alquiler en Londres: +30.6%</p>
+<div style="background: #555; color: white; padding: 4px; width: 31%;">30.6%</div>
+<p>IPC del Reino Unido: +28.4%</p>
+<div style="background: #888; color: white; padding: 4px; width: 28%;">28.4%</div>
+<p>Alquiler en París: +12.9%</p>
+<div style="background: #555; color: white; padding: 4px; width: 13%;">12.9%</div>
+<p>IPC de Francia: +16.0%</p>
+<div style="background: #888; color: white; padding: 4px; width: 16%;">16.0%</div>
+</div>
+<h2>Por qué la respuesta no es sencilla</h2>
+<p>El alquiler publicado no es lo que paga realmente la mayoría de la gente. El alquiler mediano realmente pagado en la ciudad de Nueva York según el Censo era de solo $1,748 en 2023, y $1,821 en 2024, muy por debajo de cualquier mediana de alquiler publicado de $2,593 a $4,199, porque incluye a inquilinos con alquiler estabilizado que viven allí desde hace años.</p>
+<p>Ciudad frente a metro también importa, igual que el mes inicial. Los alquileres se desplomaron en 2020, así que medir desde el mínimo de diciembre de 2020 exageraría enormemente la subida. Las comparaciones anteriores usan puntos de partida anteriores a la pandemia, y ventanas del mismo mes cuando es posible.</p>
+<p>Así que: si estás buscando un apartamento nuevo en Nueva York ahora mismo, sí, los alquileres publicados han superado a la inflación. Si ya vives en un lugar, lo que pagas realmente puede haberla seguido.</p>
+<p>Fuentes: <a href="https://streeteasy.com/blog/nyc-rental-market-update-one-year-after-fare-act/">StreetEasy</a>, <a href="https://www.realtor.com/research/may-2025-rent/">Realtor.com, informe de alquileres de mayo de 2025</a>, <a href="https://www.realtor.com/research/nyc-q4-2025/">Realtor.com NYC 4.º trim. 2025</a>, <a href="https://www.apartmentlist.com/renter-life/how-much-is-rent-in-new-york">Apartment List</a>, <a href="https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexhistorical_us_table.htm">IPC del BLS</a>, <a href="https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?GeographyType=MetropolitanMajorArea&GeographyId=2270&CategoryLevel1=Primary+Rental+Market&CategoryLevel2=Summary+Statistics&RowField=TIMESERIES">CMHC Toronto</a></p>
+</div>
+<hr>
+<p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Miscelánea, un blog sobre temas variados. Las opiniones de este artículo son suyas.</p>
+<p>© 2026 Aiden Cullo</p>
+</body>
+</html>
