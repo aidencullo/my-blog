@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Passkeys Can't Be Phished 🔑 · Miscellany</title>
+<link rel="stylesheet" href="../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Show TL;DR only';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Show full post';
+  }
+}
+</script>
+</head>
+<body>
+<p><a href="../../">Home</a></p>
+<h1>Passkeys Can't Be Phished 🔑</h1>
+<p>By Aiden Cullo</p>
+<p>Dec 4, 2026</p>
+<hr>
+<p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+<div id="tldr">
+<p><strong>TL;DR:</strong></p>
+<ul>
+<li>Passkeys can't be phished — your private key never leaves your device.</li>
+<li>Passwords are a secret you send; passkeys just sign a challenge.</li>
+<li>Harder to steal, yes — but not impossible, if your device is unlocked or your synced passkeys are exposed.</li>
+</ul>
+</div>
+<div id="full" style="display: none;">
+<p>I want to understand passkeys a little bit more myself. What seems like the main reason we use passkeys is because they're harder to steal. So it just seems like it's harder for someone to get their hands on it.</p>
+<p>I mean, I guess I don't really see why someone can't just, if someone gets access to your computer, they can take that private key and take your passkey, I think. But I feel like you could — maybe it's harder to, like, send that private key, and presumably it's harder to send the private key over the internet, you know, as opposed to like a username and password. So I guess it's there. I don't know, there are probably other protections and stuff, but I guess it's just harder to steal. I know there's various other advantages, but like, it doesn't work for phony sites. It seems that the main thing is that it's hard to steal.</p>
+<p>Then I looked it up, actually. It's saying it can't be phished. It's saying: with a password, you can send the secret directly to the website, meaning a fake site can capture it. With the passkey, your private key never leaves your phone or computer. So the website sends a random math puzzle, your device solves it. Okay, so you never even send your private key. So yeah, I guess it can't be phished. It seems like the main takeaway is that it can't be phished.</p>
+<h2>Fact check</h2>
+<p>That main takeaway is right: passkeys can't be phished, and that's the big one.</p>
+<p>Here's the background, succinctly. A password is a shared secret. Every time you log in, you send it to the website — so a fake site that looks like the real one can capture it, a breached server can leak it, and it can be guessed or reused.</p>
+<p>A passkey is different. When you create one, your device makes a pair of keys: a public key, which goes to the website, and a private key, which stays on your device. To log in, the website sends a random challenge — the "math puzzle" — your device signs it with the private key, and the website checks the signature with the public key it already has. Nothing secret is sent, and the signature only works for that one challenge, so it can't be replayed.</p>
+<p>And the passkey is tied to the real website's domain. The browser checks the origin before it signs anything, so a credential made for the real site simply won't work on a lookalike site. There's no "are you sure, do it anyway" button. That's what makes it phishing-resistant by design.</p>
+<p>On my question about someone getting access to my computer: for a device-bound passkey, the private key lives in secure hardware — Apple's Secure Enclave, a TPM on Windows, that kind of thing — and it can't be exported. Even with full admin access, an attacker can't pull the key out of memory, because it was never in memory. They'd still need to unlock the device, with your face, fingerprint, or PIN, to use it.</p>
+<p>But "harder to steal" is the right framing, not "impossible to steal." Synced passkeys — the ones that copy across your devices through iCloud or Google Password Manager — are softer, because the key has to move to sync. A recent attack nicknamed Pass-ta-key showed synced passkeys in Google Password Manager on Windows Chrome could be extracted by malware, in the worst case all of them. So the hardware-bound version is the strong one; the synced version trades some of that strength for convenience.</p>
+<p>So, corroborated: the main thing about passkeys is that they can't be phished. Harder to steal is true, and it's because there's no secret to steal — no password to type into a fake site, and nothing valuable stored on the server to breach.</p>
+<p>Sources: <a href="https://flaviocopes.com/passkeys-webauthn/">Flavio Copes, Passkeys and WebAuthn explained</a>, <a href="https://www.rollingthundersecurity.com/authentication/passkeys.html">Rolling Thunder Security, Passkeys (FIDO2 / WebAuthn)</a>, <a href="https://www.howtogeek.com/passkeys-were-supposed-to-be-more-secure-than-passwords-now-they-are-getting-hacked/">How-To Geek, Passkeys were supposed to be more secure than passwords. Now they're getting hacked</a></p>
+</div>
+<hr>
+<p>Aiden Cullo is a software engineer in New York City. He writes Miscellany, a blog about random topics. The views in this post are his own.</p>
+<p>© 2026 Aiden Cullo</p>
+</body>
+</html>
