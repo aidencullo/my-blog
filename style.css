@@ -1,3 +1,17 @@
 body {
   background-color: #f5f0e6;
 }
+
+h1 {
+  font-size: 2em;
+}
+
+.description,
+.byline {
+  font-size: 0.9em;
+}
+
+.bio {
+  font-style: italic;
+  font-size: 0.8em;
+}
