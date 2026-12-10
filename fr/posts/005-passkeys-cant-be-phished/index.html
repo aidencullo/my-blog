@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Les passkeys ne peuvent pas être hameçonnées 🔑 · Miscellanées</title>
+<link rel="stylesheet" href="../../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Afficher le résumé seulement';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = "Afficher l'article complet";
+  }
+}
+</script>
+</head>
+<body>
+<p><a href="../../">Accueil</a></p>
+<p><a href="../../../posts/005-passkeys-cant-be-phished/">English</a> · Français · <a href="../../../es/posts/005-passkeys-cant-be-phished/">Español</a></p>
+<h1>Les passkeys ne peuvent pas être hameçonnées 🔑</h1>
+<p class="byline">4 déc. 2026 à 14h08 · par Aiden Cullo</p>
+<hr>
+<p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+<div id="tldr">
+<p><strong>TL;DR :</strong></p>
+<ul>
+<li>Les passkeys ne peuvent pas être hameçonnées — votre clé privée ne quitte jamais votre appareil.</li>
+<li>Un mot de passe est un secret que vous envoyez ; une passkey signe simplement un défi.</li>
+<li>Plus difficile à voler, oui — mais pas impossible, si votre appareil est déverrouillé ou si vos passkeys synchronisées sont exposées.</li>
+</ul>
+</div>
+<div id="full" style="display: none;">
+<p>Je veux comprendre un peu mieux les passkeys moi-même. Ce qui semble être la principale raison pour laquelle on utilise les passkeys, c'est qu'elles sont plus difficiles à voler. Donc il semble simplement que ce soit plus difficile pour quelqu'un de mettre la main dessus.</p>
+<p>Je veux dire, je ne vois pas vraiment pourquoi quelqu'un ne pourrait pas simplement, si quelqu'un accède à votre ordinateur, prendre cette clé privée et prendre votre passkey, je pense. Mais j'ai l'impression qu'on pourrait — peut-être que c'est plus difficile de, comme, envoyer cette clé privée, et sans doute c'est plus difficile d'envoyer la clé privée sur internet, vous savez, par opposition à un nom d'utilisateur et un mot de passe. Donc je suppose que c'est là. Je ne sais pas, il y a probablement d'autres protections et tout, mais je suppose que c'est juste plus difficile à voler. Je sais qu'il y a divers autres avantages, mais comme, ça ne marche pas pour les faux sites. Il semble que l'essentiel, c'est que c'est difficile à voler.</p>
+<p>Ensuite j'ai cherché, en fait. Ça dit que ça ne peut pas être hameçonné. Ça dit : avec un mot de passe, vous pouvez envoyer le secret directement au site web, ce qui veut dire qu'un faux site peut le capturer. Avec la passkey, votre clé privée ne quitte jamais votre téléphone ou votre ordinateur. Donc le site web envoie un casse-tête mathématique aléatoire, votre appareil le résout. D'accord, donc vous n'envoyez même jamais votre clé privée. Donc oui, je suppose que ça ne peut pas être hameçonné. Il semble que l'essentiel à retenir, c'est que ça ne peut pas être hameçonné.</p>
+<h2>Vérification des faits</h2>
+<p>Cette conclusion principale est juste : les passkeys ne peuvent pas être hameçonnées, et c'est le point essentiel.</p>
+<p>Voici le contexte, succinctement. Un mot de passe est un secret partagé. Chaque fois que vous vous connectez, vous l'envoyez au site web — donc un faux site qui ressemble au vrai peut le capturer, un serveur piraté peut le faire fuiter, et il peut être deviné ou réutilisé.</p>
+<p>Une passkey, c'est différent. Quand vous en créez une, votre appareil fabrique une paire de clés : une clé publique, qui va au site web, et une clé privée, qui reste sur votre appareil. Pour vous connecter, le site web envoie un défi aléatoire — le « casse-tête mathématique » — votre appareil le signe avec la clé privée, et le site web vérifie la signature avec la clé publique qu'il a déjà. Rien de secret n'est envoyé, et la signature ne fonctionne que pour ce défi-là, donc elle ne peut pas être rejouée.</p>
+<p>Et la passkey est liée au domaine du vrai site web. Le navigateur vérifie l'origine avant de signer quoi que ce soit, donc un identifiant créé pour le vrai site ne fonctionnera tout simplement pas sur un site qui lui ressemble. Il n'y a pas de bouton « vous êtes sûr, faites-le quand même ». C'est ce qui la rend résistante à l'hameçonnage par conception.</p>
+<p>Sur ma question à propos de quelqu'un qui aurait accès à mon ordinateur : pour une passkey liée à l'appareil, la clé privée vit dans du matériel sécurisé — la Secure Enclave d'Apple, un TPM sous Windows, ce genre de chose — et elle ne peut pas être exportée. Même avec un accès administrateur complet, un attaquant ne peut pas extraire la clé de la mémoire, parce qu'elle n'a jamais été en mémoire. Il lui faudrait quand même déverrouiller l'appareil, avec votre visage, votre empreinte digitale ou votre code PIN, pour l'utiliser.</p>
+<p>Mais « plus difficile à voler » est la bonne formulation, pas « impossible à voler ». Les passkeys synchronisées — celles qui se copient d'un appareil à l'autre via iCloud ou le Gestionnaire de mots de passe Google — sont plus fragiles, parce que la clé doit se déplacer pour se synchroniser. Une attaque récente surnommée Pass-ta-key a montré que des passkeys synchronisées dans le Gestionnaire de mots de passe Google sur Chrome sous Windows pouvaient être extraites par un logiciel malveillant, dans le pire des cas toutes. Donc la version liée au matériel est la version forte ; la version synchronisée échange une partie de cette force contre de la commodité.</p>
+<p>Donc, corroboré : l'essentiel à propos des passkeys, c'est qu'elles ne peuvent pas être hameçonnées. Plus difficile à voler, c'est vrai, et c'est parce qu'il n'y a pas de secret à voler — pas de mot de passe à taper dans un faux site, et rien de précieux stocké sur le serveur à pirater.</p>
+<p>Sources : <a href="https://flaviocopes.com/passkeys-webauthn/">Flavio Copes, Les passkeys et WebAuthn expliqués</a>, <a href="https://www.rollingthundersecurity.com/authentication/passkeys.html">Rolling Thunder Security, Les passkeys (FIDO2 / WebAuthn)</a>, <a href="https://www.howtogeek.com/passkeys-were-supposed-to-be-more-secure-than-passwords-now-they-are-getting-hacked/">How-To Geek, Les passkeys étaient censées être plus sûres que les mots de passe. Maintenant, on les pirate</a></p>
+</div>
+<hr>
+<p class="bio">Aiden Cullo est ingénieur logiciel à New York et écrit sur des sujets divers.</p>
+<p>© 2026 Aiden Cullo</p>
+</body>
+</html>

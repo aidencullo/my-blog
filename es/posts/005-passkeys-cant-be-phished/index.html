@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Las passkeys no se pueden robar con phishing 🔑 · Miscelánea</title>
+<link rel="stylesheet" href="../../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Mostrar solo el resumen';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Mostrar el artículo completo';
+  }
+}
+</script>
+</head>
+<body>
+<p><a href="../../">Inicio</a></p>
+<p><a href="../../../posts/005-passkeys-cant-be-phished/">English</a> · <a href="../../../fr/posts/005-passkeys-cant-be-phished/">Français</a> · Español</p>
+<h1>Las passkeys no se pueden robar con phishing 🔑</h1>
+<p class="byline">4 dic. 2026 a las 14:08 · por Aiden Cullo</p>
+<hr>
+<p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+<div id="tldr">
+<p><strong>TL;DR:</strong></p>
+<ul>
+<li>Las passkeys no se pueden robar mediante phishing: tu clave privada nunca sale de tu dispositivo.</li>
+<li>Una contraseña es un secreto que envías; una passkey simplemente firma un reto.</li>
+<li>Más difícil de robar, sí, pero no imposible, si tu dispositivo está desbloqueado o tus passkeys sincronizadas quedan expuestas.</li>
+</ul>
+</div>
+<div id="full" style="display: none;">
+<p>Quiero entender un poco mejor las passkeys yo mismo. Lo que parece ser la razón principal por la que usamos las passkeys es que son más difíciles de robar. Así que simplemente parece que es más difícil que alguien les eche mano.</p>
+<p>Quiero decir, supongo que no veo realmente por qué alguien no podría simplemente, si alguien accede a tu computadora, tomar esa clave privada y llevarse tu passkey, creo. Pero siento que podrías — quizás es más difícil, como, enviar esa clave privada, y presumiblemente es más difícil enviar la clave privada por internet, sabes, a diferencia de un nombre de usuario y una contraseña. Así que supongo que ahí está. No sé, probablemente hay otras protecciones y demás, pero supongo que simplemente es más difícil de robar. Sé que hay varias otras ventajas, pero como, no funciona para sitios falsos. Parece que lo principal es que es difícil de robar.</p>
+<p>Luego lo busqué, de hecho. Dice que no se puede robar con phishing. Dice: con una contraseña, puedes enviar el secreto directamente al sitio web, lo que significa que un sitio falso puede capturarlo. Con la passkey, tu clave privada nunca sale de tu teléfono o tu computadora. Así que el sitio web envía un rompecabezas matemático aleatorio, tu dispositivo lo resuelve. Vale, así que ni siquiera envías tu clave privada. Así que sí, supongo que no se puede robar con phishing. Parece que la conclusión principal es que no se puede robar con phishing.</p>
+<h2>Verificación de datos</h2>
+<p>Esa conclusión principal es correcta: las passkeys no se pueden robar mediante phishing, y ese es el punto importante.</p>
+<p>Este es el contexto, en pocas palabras. Una contraseña es un secreto compartido. Cada vez que inicias sesión, la envías al sitio web, así que un sitio falso que se parezca al real puede capturarla, un servidor vulnerado puede filtrarla, y se puede adivinar o reutilizar.</p>
+<p>Una passkey es diferente. Cuando creas una, tu dispositivo genera un par de claves: una clave pública, que va al sitio web, y una clave privada, que se queda en tu dispositivo. Para iniciar sesión, el sitio web envía un reto aleatorio — el «rompecabezas matemático» — tu dispositivo lo firma con la clave privada, y el sitio web verifica la firma con la clave pública que ya tiene. No se envía nada secreto, y la firma solo funciona para ese reto, así que no se puede reutilizar.</p>
+<p>Y la passkey está vinculada al dominio del sitio web real. El navegador verifica el origen antes de firmar nada, así que una credencial creada para el sitio real simplemente no funcionará en un sitio que se le parezca. No hay botón de «¿estás seguro?, hazlo de todos modos». Eso es lo que la hace resistente al phishing por diseño.</p>
+<p>Sobre mi pregunta de que alguien acceda a mi computadora: en el caso de una passkey ligada al dispositivo, la clave privada vive en hardware seguro — el Secure Enclave de Apple, un TPM en Windows, ese tipo de cosas — y no se puede exportar. Incluso con acceso total de administrador, un atacante no puede sacar la clave de la memoria, porque nunca estuvo en la memoria. Aun así necesitaría desbloquear el dispositivo, con tu cara, tu huella o tu PIN, para usarla.</p>
+<p>Pero «más difícil de robar» es la formulación correcta, no «imposible de robar». Las passkeys sincronizadas — las que se copian entre tus dispositivos a través de iCloud o del Administrador de contraseñas de Google — son más débiles, porque la clave tiene que moverse para sincronizarse. Un ataque reciente apodado Pass-ta-key mostró que las passkeys sincronizadas en el Administrador de contraseñas de Google en Chrome para Windows podían ser extraídas por malware, en el peor de los casos todas. Así que la versión ligada al hardware es la fuerte; la versión sincronizada cambia parte de esa fuerza por comodidad.</p>
+<p>Así que, corroborado: lo principal de las passkeys es que no se pueden robar mediante phishing. Más difícil de robar es cierto, y es porque no hay ningún secreto que robar: ni contraseña que teclear en un sitio falso, ni nada valioso guardado en el servidor que se pueda vulnerar.</p>
+<p>Fuentes: <a href="https://flaviocopes.com/passkeys-webauthn/">Flavio Copes, Las passkeys y WebAuthn explicadas</a>, <a href="https://www.rollingthundersecurity.com/authentication/passkeys.html">Rolling Thunder Security, Passkeys (FIDO2 / WebAuthn)</a>, <a href="https://www.howtogeek.com/passkeys-were-supposed-to-be-more-secure-than-passwords-now-they-are-getting-hacked/">How-To Geek, Se suponía que las passkeys eran más seguras que las contraseñas. Ahora las están hackeando</a></p>
+</div>
+<hr>
+<p class="bio">Aiden Cullo es ingeniero de software en Nueva York y escribe sobre temas variados.</p>
+<p>© 2026 Aiden Cullo</p>
+</body>
+</html>
