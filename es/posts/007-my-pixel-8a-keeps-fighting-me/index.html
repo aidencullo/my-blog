@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mi Pixel 8a no deja de darme problemas 📱 · Miscelánea</title>
+<link rel="stylesheet" href="../../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Mostrar solo el resumen';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Mostrar el artículo completo';
+  }
+}
+</script>
+</head>
+<body>
+<p><a href="../../">Inicio</a></p>
+<p><a href="../../../posts/007-my-pixel-8a-keeps-fighting-me/">English</a> · <a href="../../../fr/posts/007-my-pixel-8a-keeps-fighting-me/">Français</a> · Español</p>
+<h1>Mi Pixel 8a no deja de darme problemas 📱</h1>
+<p class="byline">12 dic. 2026 a las 11:25 · por Aiden Cullo</p>
+<hr>
+<p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+<div id="tldr">
+<p><strong>TL;DR:</strong> Tengo problemas constantes con mi Pixel 8a — el desbloqueo con huella dactilar falla sin parar y hablar con Gemini por voz rara vez funciona como debería — y resulta que mucha otra gente tiene los mismos problemas.</p>
+</div>
+<div id="full" style="display: none;">
+<p>No sé por qué tengo tantas dificultades con mi Pixel 8a. Las dos cosas que no dejan de estorbarme son el desbloqueo con huella dactilar y las funciones de voz de Gemini — básicamente, las dos cosas que se supone que hacen que el teléfono se sienta sin esfuerzo.</p>
+<p>El desbloqueo con el pulgar es la primera. Apoyo el pulgar en la pantalla y, demasiado a menudo, no pasa nada, o falla y me manda al PIN. Una función que debería ahorrar un segundo termina costando varios, varias veces al día.</p>
+<p>La segunda es hablar con Gemini. Cuando trato de hablarle por voz, a menudo no responde como debería, o no responde en absoluto. Ahora dicto casi todo, así que un asistente de voz que no puede escuchar de forma fiable no es una pequeña molestia — es mi forma principal de usar el teléfono la que se rompe.</p>
+<p>Pedí un poco de reconocimiento: ¿estoy solo en esto, o es un problema conocido? Resulta que no estoy solo, en ninguno de los dos casos.</p>
+<h2>Lo que encontré</h2>
+<p><strong>El lector de huellas es un problema documentado del Pixel 8a.</strong> El resumen de Android Authority sobre los problemas comunes del Pixel 8a coloca los problemas del lector de huellas cerca de lo alto de la lista: algunos usuarios dicen que requiere varios intentos, y unos pocos dicen que no funciona en absoluto. El culpable habitual que señalan es el protector de pantalla — las soluciones sugeridas son activar el modo protector de pantalla para aumentar la sensibilidad táctil, añadir la misma huella dos veces y, si nunca funciona, ejecutar la prueba de huella en la aplicación de diagnóstico de Pixel para comprobar un fallo de hardware. La propia página de ayuda de Google dice más o menos lo mismo: presionar firmemente y mantener, mantener la pantalla limpia, volver a registrar la huella y usar un protector de pantalla certificado Made for Google, porque uno no certificado puede interferir con el sensor. También hay hilos de la comunidad de propietarios de Pixel 8a cuyo desbloqueo con huella es tan poco fiable que el teléfono vuelve constantemente al PIN — exactamente mi experiencia.</p>
+<p><strong>Los problemas de voz de Gemini también están muy extendidos, y parecen ligados al cambio de Google Assistant a Gemini.</strong> Desde que Google reemplazó Assistant por Gemini en los teléfonos Android, mucha gente informa de que «Hey Google» dejó de funcionar, o funciona unas horas después de reiniciar y luego se detiene otra vez. La solución común es que el ajuste de manos libres tiene que volver a activarse dentro de la propia aplicación Gemini — Gemini, luego tu foto de perfil, luego Ajustes, luego «Hablar con Gemini con manos libres» — y Voice Match tiene que volver a entrenarse. La gente también informa de que la conversación de voz de Gemini se corta a mitad de una respuesta, y los propietarios de Pixel se quejan en general de que Gemini no puede ejecutar de forma fiable los comandos de voz básicos que Assistant manejaba, lo que ha empujado a algunos a volver a otros teléfonos.</p>
+<p>Así que el resumen honesto es: mi Pixel 8a no está excepcionalmente roto. El sensor de huellas es caprichoso por diseño — un lector óptico bajo el cristal de la pantalla, sensible a los protectores de pantalla, a los dedos secos y a lo fuerte que presiones — y el asistente de voz está en medio de una transición desordenada de un sistema de comandos ligero a un modelo generativo más inteligente en algunos aspectos y menos fiable en otros.</p>
+<p>Eso no lo hace menos frustrante. Un teléfono debería desbloquearse cuando lo toco, y escuchar cuando le hablo. Esas no son funciones avanzadas. Son lo básico, y ahora mismo mi teléfono está teniendo dificultades con ambas.</p>
+<h2>Para seguir leyendo</h2>
+<ul>
+<li><a href="https://www.androidauthority.com/google-pixel-8a-problems-fixes-3453789/">Google Pixel 8a problems and how to fix them</a> — Android Authority sobre el lector de huellas que requiere varios intentos, y las soluciones del protector de pantalla.</li>
+<li><a href="https://support.google.com/pixelphone/answer/13537318?hl=en-AU">Fix issues with your fingerprint sensor on your Pixel phone</a> — la solución de problemas de Google: presionar firmemente, limpiar la pantalla, volver a registrar, solo protectores certificados.</li>
+<li><a href="https://www.technologysage.com/hey-google-not-working/">Hey Google Not Working After Gemini? 9 Fixes</a> — sobre «Hey Google» que se rompe después del cambio a Gemini, y volver a activar el manos libres dentro de la aplicación Gemini.</li>
+<li><a href="https://support.google.com/pixelphone/thread/377577702/my-google-assistant-is-not-responding-to-hey-google">My Google assistant is not responding to hey Google</a> — propietarios de Pixel que informan de que el asistente deja de responder hasta que se reinicia el teléfono.</li>
+<li><a href="https://www.phonearena.com/news/pixel-users-prefer-google-assistant-over-gemini_id184833">Pixel users say Google made a huge blunder with this decision</a> — sobre propietarios de Pixel frustrados porque Gemini no puede hacer los comandos de voz básicos que Assistant manejaba.</li>
+</ul>
+</div>
+<hr>
+<p class="bio">Aiden Cullo es ingeniero de software en Nueva York y escribe sobre temas variados.</p>
+<p>© 2026 Aiden Cullo</p>
+</body>
+</html>

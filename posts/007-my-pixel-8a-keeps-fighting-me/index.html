@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My Pixel 8a Keeps Fighting Me 📱 · Miscellany</title>
+<link rel="stylesheet" href="../../style.css">
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = 'Show TL;DR only';
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = 'Show full post';
+  }
+}
+</script>
+</head>
+<body>
+<p><a href="../../">Home</a></p>
+<p>English · <a href="../../fr/posts/007-my-pixel-8a-keeps-fighting-me/">Français</a> · <a href="../../es/posts/007-my-pixel-8a-keeps-fighting-me/">Español</a></p>
+<h1>My Pixel 8a Keeps Fighting Me 📱</h1>
+<p class="byline">Dec 12, 2026 at 11:25am · by Aiden Cullo</p>
+<hr>
+<p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+<div id="tldr">
+<p><strong>TL;DR:</strong> I'm having constant trouble with my Pixel 8a — the fingerprint unlock keeps failing and talking to Gemini by voice rarely works the way it should — and it turns out a lot of other people are hitting the same problems.</p>
+</div>
+<div id="full" style="display: none;">
+<p>I don't know why I'm having so much difficulty with my Pixel 8a. The two things that keep getting in my way are the fingerprint unlock and the Gemini voice features — basically, the two things that are supposed to make the phone feel effortless.</p>
+<p>The thumbprint unlock is the first one. I press my thumb to the screen and, too often, nothing happens, or it fails and sends me to the PIN. A feature that is meant to save a second ends up costing several, several times a day.</p>
+<p>The second is talking to Gemini. When I try to talk to it by voice, it often doesn't respond the way it should, or doesn't respond at all. I dictate almost everything now, so a voice assistant that can't reliably listen is not a small annoyance — it is the main way I use the phone breaking down.</p>
+<p>I asked for some reconnaissance: am I alone in this, or is it a known problem? It turns out I am not alone, on either count.</p>
+<h2>What I found</h2>
+<p><strong>The fingerprint scanner is a documented Pixel 8a problem.</strong> Android Authority's roundup of common Pixel 8a problems lists fingerprint scanner trouble near the top: some users say it requires multiple attempts to work, and a few say it doesn't work at all. The usual culprit they point to is the screen protector — the suggested fixes are turning on Screen Protector Mode to increase touch sensitivity, adding the same fingerprint twice, and, if it never works, running the fingerprint test in the Pixel Diagnostic app to check for a hardware fault. Google's own support page says much the same: press and hold firmly, keep the display clean, re-enrol the fingerprint, and use a Made for Google-certified screen protector, because an uncertified one can interfere with the sensor. There are also community threads from Pixel 8a owners whose fingerprint unlock is so unreliable that the phone keeps falling back to PIN — which is exactly my experience.</p>
+<p><strong>The Gemini voice problems are widespread too, and they seem tied to the switch from Google Assistant to Gemini.</strong> Since Google replaced Assistant with Gemini on Android phones, a lot of people report that "Hey Google" stopped working, or works for a few hours after a restart and then stops again. The common fix is that the hands-free setting has to be turned back on inside the Gemini app itself — Gemini, then your profile picture, then Settings, then "Talk to Gemini hands-free" — and Voice Match has to be retrained. People also report Gemini's voice conversation dropping out mid-response, and Pixel owners more broadly complaining that Gemini can't reliably do the basic voice commands Assistant used to handle, which has pushed some of them back to other phones entirely.</p>
+<p>So the honest summary is: my Pixel 8a is not uniquely broken. The fingerprint sensor is finicky by design — an optical reader under the display glass, sensitive to screen protectors, dry fingers, and how firmly you press — and the voice assistant is in the middle of a messy transition from a lightweight command system to a generative model that is smarter in some ways and less reliable in others.</p>
+<p>That doesn't make it less frustrating. A phone should unlock when I touch it, and listen when I talk to it. Those are not advanced features. They are the basics, and right now my phone is struggling with both.</p>
+<h2>Further reading</h2>
+<ul>
+<li><a href="https://www.androidauthority.com/google-pixel-8a-problems-fixes-3453789/">Google Pixel 8a problems and how to fix them</a> — Android Authority on the fingerprint scanner requiring multiple attempts, and the screen-protector fixes.</li>
+<li><a href="https://support.google.com/pixelphone/answer/13537318?hl=en-AU">Fix issues with your fingerprint sensor on your Pixel phone</a> — Google's own troubleshooting: press firmly, clean the display, re-enrol, certified screen protectors only.</li>
+<li><a href="https://www.technologysage.com/hey-google-not-working/">Hey Google Not Working After Gemini? 9 Fixes</a> — on "Hey Google" breaking after the switch to Gemini, and turning hands-free back on inside the Gemini app.</li>
+<li><a href="https://support.google.com/pixelphone/thread/377577702/my-google-assistant-is-not-responding-to-hey-google">My Google assistant is not responding to hey Google</a> — Pixel owners reporting the assistant stops responding until the phone is restarted.</li>
+<li><a href="https://www.phonearena.com/news/pixel-users-prefer-google-assistant-over-gemini_id184833">Pixel users say Google made a huge blunder with this decision</a> — on Pixel owners frustrated that Gemini can't do basic voice commands Assistant handled.</li>
+</ul>
+</div>
+<hr>
+<p class="bio">Aiden Cullo is a software engineer in New York City who writes about random topics.</p>
+<p>© 2026 Aiden Cullo</p>
+</body>
+</html>
