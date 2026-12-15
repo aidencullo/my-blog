@@ -39,3 +39,5 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid
 hr { border: 0; border-top: 1px solid #c8bead; }
 img, video { max-width: 100%; height: auto; }
 pre { overflow-x: auto; }
+
+p[style*="margin-block: 0.4em"] { line-height: normal; }
