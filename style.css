@@ -15,3 +15,27 @@ h1 {
   font-style: italic;
   font-size: 0.8em;
 }
+
+/* Shared off-white blog theme. */
+html { background-color: #f5f0e6; color: #26231f; }
+body {
+  box-sizing: border-box;
+  background-color: #f5f0e6;
+  color: #26231f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  max-width: 44rem;
+  margin: clamp(1rem, 4vw, 2rem) auto;
+  padding: 0 clamp(1rem, 4vw, 1.5rem);
+  overflow-wrap: break-word;
+}
+h1 { font-size: clamp(1.8rem, 5vw, 2.25rem); line-height: 1.15; }
+h2 { font-size: 1.35rem; line-height: 1.25; }
+a { color: #254875; text-decoration: underline; text-underline-offset: 0.12em; }
+a:visited { color: #5b3b6b; }
+a:hover { color: #162c4a; }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #254875; outline-offset: 3px; }
+hr { border: 0; border-top: 1px solid #c8bead; }
+img, video { max-width: 100%; height: auto; }
+pre { overflow-x: auto; }
